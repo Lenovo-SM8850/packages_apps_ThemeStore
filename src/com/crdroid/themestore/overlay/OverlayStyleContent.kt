@@ -390,7 +390,7 @@ private fun StyleGrid(
                             working = option.key == busyKey,
                             enabled = enabled,
                             onClick = { onClick(option) },
-                            onLongClick = { onLongClick(option) },
+                            onLongClick = if (option.removable) { { onLongClick(option) } } else null,
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxHeight(),
@@ -410,7 +410,7 @@ private fun StyleCard(
     working: Boolean,
     enabled: Boolean,
     onClick: () -> Unit,
-    onLongClick: () -> Unit,
+    onLongClick: (() -> Unit)?,
     modifier: Modifier = Modifier,
 ) {
     val scheme = MaterialTheme.colorScheme
