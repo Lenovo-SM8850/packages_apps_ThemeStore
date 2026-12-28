@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="themestore_download_deleted">%1$s 已删除</string>
+    <string name="themestore_emoji_apps_restored">此前覆盖过表情字体的应用现在会重新获取自带表情。</string>
+    <string name="themestore_font_weight_thin">极细</string>
+    <string name="themestore_online_fonts_category_display">展示体</string>
+    <string name="themestore_online_fonts_offline">当前离线，展示已下载字体。</string>
+</resources>

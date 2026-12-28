@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="themestore_color_picker_hex_rgb">Код HEX (#RRGGBB)</string>
+    <string name="themestore_emoji_add">Выбрать свой шрифт эмодзи</string>
+    <string name="themestore_emoji_apps_confirm">Выбранный шрифт эмодзи будет скопирован поверх всех шрифтов эмодзи в данных приложений, Facebook и Messenger перестанут загружать собственные шрифты, кэш этих приложений и Gboard будет очищен, а поставщик шрифтов Сервисов Google Play — отключён. Затронутые приложения будут принудительно остановлены. Повторите сброс после обновления этих приложений.</string>
+    <plurals name="themestore_emoji_apps_done">
+        <item quantity="one">В данных приложений заменён %1$d шрифт эмодзи. Приложения с загружаемыми эмодзи теперь используют системные.</item>
+        <item quantity="few">В данных приложений заменены %1$d шрифта эмодзи. Приложения с загружаемыми эмодзи теперь используют системные.</item>
+        <item quantity="many">В данных приложений заменено %1$d шрифтов эмодзи. Приложения с загружаемыми эмодзи теперь используют системные.</item>
+        <item quantity="other">В данных приложений заменено %1$d шрифта эмодзи. Приложения с загружаемыми эмодзи теперь используют системные.</item>
+    </plurals>
+    <string name="themestore_emoji_apps_restore_confirm">Все шрифты эмодзи в данных приложений будут удалены, Facebook и Messenger снова смогут загружать собственные, кэш этих приложений и Gboard будет очищен, а поставщик шрифтов Сервисов Google Play — снова включён. Затронутые приложения будут принудительно остановлены.</string>
+    <string name="themestore_emoji_apps_restore_summary">Если в Gboard, Facebook, Messenger и других приложениях всё ещё отображаются эмодзи из удалённого шрифта, восстановление удалит скопированные шрифты эмодзи, и каждое приложение снова загрузит собственный.</string>
+    <string name="themestore_emoji_apps_restored">Приложения со скопированным шрифтом эмодзи теперь снова загружают собственный.</string>
+    <string name="themestore_emoji_apps_summary">Некоторые приложения содержат или загружают собственные эмодзи (Facebook, Messenger и приложения с загружаемыми эмодзи Google). Сброс копирует ваш шрифт эмодзи поверх их шрифтов.</string>
+    <string name="themestore_emoji_current">Текущие эмодзи</string>
+    <string name="themestore_emoji_custom_section">Свои эмодзи</string>
+    <string name="themestore_emoji_error_checksum">Загруженный шрифт эмодзи не совпадает с ожидаемым файлом. Повторите попытку позже.</string>
+    <string name="themestore_emoji_error_download">Не удалось загрузить шрифт эмодзи. Проверьте подключение и повторите попытку.</string>
+    <string name="themestore_emoji_error_generic">Не удалось изменить эмодзи (ошибка %1$d)</string>
+    <string name="themestore_emoji_error_invalid_file">Этот файл не является шрифтом эмодзи, который может использовать система. Выберите шрифт .ttf размером до 128 МБ с цветными эмодзи.</string>
+    <string name="themestore_emoji_error_not_installed">Сначала установите свой шрифт эмодзи.</string>
+    <string name="themestore_emoji_error_title">Не удалось изменить эмодзи</string>
+    <string name="themestore_emoji_footer">Стили эмодзи загружаются из репозитория тем Synkaeon и хранятся на устройстве, поэтому между ними можно переключаться без повторной загрузки. Вы также можете добавить собственный шрифт эмодзи .ttf размером до 128 МБ, например из модуля Magisk (system/fonts/NotoColorEmoji.ttf). Эмодзи, отсутствующие в шрифте, по-прежнему будут браться из системного.</string>
+    <string name="themestore_emoji_install_message">Эти эмодзи заменят системные во всех приложениях, использующих системный шрифт. Перезапуск сейчас перезапустит интерфейс системы и закроет все запущенные приложения, чтобы они применили новые эмодзи. Если перезапустить позже, каждое приложение обновится при следующем запуске.</string>
+    <string name="themestore_emoji_pending_systemui_body">Эмодзи %1$s установлены. Интерфейс системы и запущенные приложения показывают прежние эмодзи до перезапуска. Перезапуск закроет все запущенные приложения.</string>
+    <string name="themestore_emoji_presets_section">Стили эмодзи</string>
+    <string name="themestore_emoji_remove_message">Системные эмодзи вернутся после перезапуска интерфейса системы и приложений. Перезапуск сейчас закроет все запущенные приложения. Скопированные в приложения шрифты эмодзи будут удалены, чтобы приложения снова загрузили собственные, а затронутые приложения будут принудительно остановлены.</string>
+    <string name="themestore_emoji_remove_title">Удалить свои эмодзи?</string>
+    <string name="themestore_emoji_removing">Удаление своих эмодзи…</string>
+    <string name="themestore_emoji_replace_custom">Установить другой шрифт эмодзи</string>
+    <string name="themestore_emoji_title">Системные эмодзи</string>
+    <string name="themestore_emoji_updating_apps">Обновление эмодзи в приложениях…</string>
+    <string name="themestore_font_weight_extra_light">Сверхсветлый</string>
+    <string name="themestore_online_fonts_category_display">Акцидентный</string>
+    <string name="themestore_online_fonts_sort_name">A–Z</string>
+    <plurals name="themestore_online_fonts_styles">
+        <item quantity="one">%d стиль</item>
+        <item quantity="few">%d стиля</item>
+        <item quantity="many">%d стилей</item>
+        <item quantity="other">%d стиля</item>
+    </plurals>
+</resources>

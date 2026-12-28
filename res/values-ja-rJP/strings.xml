@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="themestore_all_installed">テーマ リポジトリのすべてのスタイルは、すでにこのデバイスにあります。</string>
+    <string name="themestore_apply_failed">このスタイルを適用できませんでした。</string>
+    <string name="themestore_available_section">ダウンロード可能</string>
+    <string name="themestore_backgesture_current">現在の矢印スタイル</string>
+    <string name="themestore_backgesture_footer">矢印スタイルは、画面の端からスワイプして戻るときに表示される矢印を変更します。スタイルは Synkaeon のテーマ リポジトリから提供されます。すぐにインストールすることも、ダウンロードしておいて後でオフラインでインストールすることもできます。インストール済みのスタイルを長押しすると削除できます。</string>
+    <string name="themestore_backgesture_title">「戻る」操作の矢印スタイル</string>
+    <string name="themestore_battery_current">現在のバッテリー アイコン</string>
+    <string name="themestore_battery_footer">バッテリー アイコンのテーマは、ステータスバーのバッテリー アイコンのデザインを変更します。適用している間は、ステータスバーの設定で選んだバッテリー スタイルの代わりにテーマが表示されます。テーマは Synkaeon のテーマ リポジトリから提供されます。すぐにインストールすることも、ダウンロードしておいて後でオフラインでインストールすることもできます。インストール済みのテーマを長押しすると削除できます。</string>
+    <string name="themestore_battery_title">バッテリー アイコンのテーマ</string>
+    <string name="themestore_catalog_error">スタイルを読み込めませんでした。接続を確認してください。</string>
+    <string name="themestore_charging_current">現在の充電時のアニメーション</string>
+    <string name="themestore_charging_footer">充電アニメーションは、デバイスを充電器に接続すると再生されます。アニメーションは Synkaeon のテーマ リポジトリから提供されます。すぐにインストールすることも、ダウンロードしておいて後でオフラインでインストールすることもできます。インストール済みのアニメーションを長押しすると削除できます。</string>
+    <string name="themestore_clock_footer">カスタム時計スタイルは、AOSP の時計スタイルをカスタム時計に置き換えます。スナップショットは無効になります。代わりに、カスタムの天気を有効にして使用できます。</string>
+    <string name="themestore_download_failed">このスタイルをダウンロードできませんでした。接続を確認して、もう一度お試しください。</string>
+    <string name="themestore_downloading">%1$s をダウンロード中…</string>
+    <string name="themestore_emoji_apps_restore">サードパーティ製アプリを復元</string>
+    <string name="themestore_emoji_apps_restored">コピーされた絵文字フォントを使用していたアプリが、本来のフォントを再取得するようになりました。</string>
+    <string name="themestore_font_install_message">別のフォントを選択するまで、このフォントがシステムとアプリの文字に使われます。このファイルのスタイルのみがインストールされるため、太字と斜体はこのフォントから生成されます。フォントスタイルは「デフォルト」に戻ります。すべての場所に適用するには再起動が必要です。</string>
+    <string name="themestore_font_preview_quote">いろはにほへと ちりぬるを わかよたれそ つねならむ</string>
+    <string name="themestore_font_sample_short">いろはにほへと</string>
+    <string name="themestore_font_weight_thin">最細</string>
+    <string name="themestore_iconpack_current">現在のアイコンパック</string>
+    <string name="themestore_iconpack_footer">アイコンパックは、クイック設定、ステータスバー、設定アプリのシステム アイコンを変更します。パックは Synkaeon のテーマ リポジトリから提供されます。すぐにインストールすることも、ダウンロードしておいて後でオフラインでインストールすることもできます。インストール済みのパックを長押しすると削除できます。</string>
+    <string name="themestore_install_apply">インストールして適用</string>
+    <string name="themestore_install_failed">このスタイルをインストールできませんでした。</string>
+    <string name="themestore_install_message">スタイルはデバイスにインストールされたままになるため、再ダウンロードせずにいつでも元のスタイルに切り替えられます。</string>
+    <string name="themestore_install_only">インストールして、後で適用</string>
+    <string name="themestore_on_device_section">このデバイス上</string>
+    <string name="themestore_pending_reboot_body">%1$s を設定しました。一部のアプリでは、再起動するまで以前のスタイルが維持されます。</string>
+    <string name="themestore_pending_reboot_title">再起動して完了</string>
+    <string name="themestore_pending_systemui_title">システム UI を再起動して完了</string>
+    <string name="themestore_play_animation">アニメーションを再生</string>
+    <string name="themestore_remove_failed">このスタイルを削除できませんでした。</string>
+    <string name="themestore_remove_message">このスタイルをアンインストールします。使用中の場合はデフォルトに戻ります。いつでも再ダウンロードできます。</string>
+    <string name="themestore_remove_title">%1$s を削除しますか？</string>
+    <string name="themestore_removing">%1$s を削除中…</string>
+    <string name="themestore_signal_current">現在の電波アイコン</string>
+    <string name="themestore_signal_footer">電波アイコンのスタイルは、ステータスバーとクイック設定のモバイル ネットワークの電波バーを変更します。スタイルは Synkaeon のテーマ リポジトリから提供されます。すぐにインストールすることも、ダウンロードしておいて後でオフラインでインストールすることもできます。インストール済みのスタイルを長押しすると削除できます。</string>
+    <string name="themestore_udfps_animation_current">現在の指紋アニメーション</string>
+    <string name="themestore_udfps_animation_footer">指紋アニメーションは、ロック画面で指紋を読み取っている間、画面内指紋認証センサーの周囲で再生されます。ダウンロード済みまたはインストール済みのアニメーションのプレビューをタップすると再生できます。アニメーションは Synkaeon のテーマ リポジトリから提供されます。すぐにインストールすることも、ダウンロードしておいて後でオフラインでインストールすることもできます。インストール済みのアニメーションを長押しすると削除できます。</string>
+    <string name="themestore_udfps_animation_title">指紋アニメーション</string>
+    <string name="themestore_udfps_icon_current">現在の指紋アイコン</string>
+    <string name="themestore_udfps_icon_footer">指紋アイコンは、画面内指紋認証センサーの上に表示されるアイコンを置き換えます。アイコンは Synkaeon のテーマ リポジトリから提供されます。すぐにインストールすることも、ダウンロードしておいて後でオフラインでインストールすることもできます。インストール済みのアイコンを長押しすると削除できます。</string>
+    <string name="themestore_udfps_icon_title">指紋アイコン</string>
+    <string name="themestore_update_available">アップデートあり</string>
+    <string name="themestore_wifi_current">現在の Wi-Fi アイコン</string>
+    <string name="themestore_wifi_footer">Wi-Fi アイコンのスタイルは、ステータスバーとクイック設定の Wi-Fi の電波アイコンを変更します。スタイルは Synkaeon のテーマ リポジトリから提供されます。すぐにインストールすることも、ダウンロードしておいて後でオフラインでインストールすることもできます。インストール済みのスタイルを長押しすると削除できます。</string>
+</resources>

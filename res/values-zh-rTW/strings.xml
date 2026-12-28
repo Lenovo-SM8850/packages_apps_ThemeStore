@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="themestore_all_installed">主題儲存庫中的所有樣式都已在此裝置上。</string>
+    <string name="themestore_apply_failed">無法套用此樣式。</string>
+    <string name="themestore_available_section">可下載</string>
+    <string name="themestore_backgesture_current">目前箭頭樣式</string>
+    <string name="themestore_backgesture_footer">箭頭樣式會變更從螢幕邊緣滑動返回時顯示的箭頭。這些樣式來自 Synkaeon 主題儲存庫：可以立即安裝，也可以先下載，之後離線安裝。長按已安裝的樣式即可移除。</string>
+    <string name="themestore_backgesture_title">返回手勢箭頭樣式</string>
+    <string name="themestore_battery_current">目前電池圖示</string>
+    <string name="themestore_battery_footer">電池圖示主題會重新繪製狀態列的電池圖示。套用期間，它會取代在狀態列設定中選擇的電池樣式。這些主題來自 Synkaeon 主題儲存庫：可以立即安裝，也可以先下載，之後離線安裝。長按已安裝的主題即可移除。</string>
+    <string name="themestore_battery_title">電池圖示主題</string>
+    <string name="themestore_catalog_error">無法載入樣式。請檢查網路連線。</string>
+    <string name="themestore_charging_current">目前充電動畫</string>
+    <string name="themestore_charging_footer">裝置接上充電器時會播放充電動畫。這些動畫來自 Synkaeon 主題儲存庫：可以立即安裝，也可以先下載，之後離線安裝。長按已安裝的動畫即可移除。</string>
+    <string name="themestore_download_failed">無法下載此樣式。請檢查網路連線後再試一次。</string>
+    <string name="themestore_downloading">正在下載 %1$s…</string>
+    <string name="themestore_font_sample_short">敏捷的棕色狐狸</string>
+    <string name="themestore_font_weight_thin">極細</string>
+    <string name="themestore_iconpack_current">目前圖示包</string>
+    <string name="themestore_iconpack_footer">圖示包會變更快速設定、狀態列和「設定」中的系統圖示。這些圖示包來自 Synkaeon 主題儲存庫：可以立即安裝，也可以先下載，之後離線安裝。長按已安裝的圖示包即可移除。</string>
+    <string name="themestore_install_apply">安裝並套用</string>
+    <string name="themestore_install_failed">無法安裝此樣式。</string>
+    <string name="themestore_install_message">樣式會保留安裝在裝置上，因此你隨時可以切換回來，無需重新下載。</string>
+    <string name="themestore_install_only">安裝，稍後套用</string>
+    <string name="themestore_on_device_section">在此裝置上</string>
+    <string name="themestore_online_fonts_category_display">標題</string>
+    <string name="themestore_pending_reboot_body">已設定 %1$s。部分應用程式在重新開機前會保留先前的樣式。</string>
+    <string name="themestore_play_animation">播放動畫</string>
+    <string name="themestore_remove_failed">無法移除此樣式。</string>
+    <string name="themestore_remove_message">這會解除安裝此樣式。如果正在使用，會回復為預設樣式。你隨時可以重新下載。</string>
+    <string name="themestore_remove_title">要移除 %1$s 嗎？</string>
+    <string name="themestore_removing">正在移除 %1$s…</string>
+    <string name="themestore_signal_current">目前訊號圖示</string>
+    <string name="themestore_signal_footer">訊號圖示樣式會變更狀態列和快速設定中的行動網路訊號格。這些樣式來自 Synkaeon 主題儲存庫：可以立即安裝，也可以先下載，之後離線安裝。長按已安裝的樣式即可移除。</string>
+    <string name="themestore_udfps_animation_current">目前指紋動畫</string>
+    <string name="themestore_udfps_animation_footer">在鎖定畫面上讀取指紋時，指紋動畫會在螢幕下指紋感應器周圍播放。輕觸已下載或已安裝動畫的預覽即可播放。這些動畫來自 Synkaeon 主題儲存庫：可以立即安裝，也可以先下載，之後離線安裝。長按已安裝的動畫即可移除。</string>
+    <string name="themestore_udfps_animation_title">指紋動畫</string>
+    <string name="themestore_udfps_icon_current">目前指紋圖示</string>
+    <string name="themestore_udfps_icon_footer">指紋圖示會取代螢幕下指紋感應器上方顯示的圖示。這些圖示來自 Synkaeon 主題儲存庫：可以立即安裝，也可以先下載，之後離線安裝。長按已安裝的圖示即可移除。</string>
+    <string name="themestore_udfps_icon_title">指紋圖示</string>
+    <string name="themestore_update_available">有可用更新</string>
+    <string name="themestore_wifi_current">目前 Wi-Fi 圖示</string>
+    <string name="themestore_wifi_footer">Wi-Fi 圖示樣式會變更狀態列和快速設定中的 Wi-Fi 訊號圖示。這些樣式來自 Synkaeon 主題儲存庫：可以立即安裝，也可以先下載，之後離線安裝。長按已安裝的樣式即可移除。</string>
+</resources>
