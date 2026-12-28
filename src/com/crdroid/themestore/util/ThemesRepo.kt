@@ -17,7 +17,7 @@ import java.security.MessageDigest
 internal object ThemesRepo {
 
     private const val BASE_URL =
-        "https://raw.githubusercontent.com/Evolution-X/vendor_themes/cnb/"
+        "https://raw.githubusercontent.com/Synkaeon/vendor_themes/cnb/"
     private const val CONNECT_TIMEOUT_MS = 15_000
     private const val READ_TIMEOUT_MS = 30_000
 
