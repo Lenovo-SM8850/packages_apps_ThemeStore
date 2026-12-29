@@ -17,7 +17,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.SubSettingsBase">
 
-        <!-- Opened from SynkLab, which shares the system uid. -->
+        <!-- Opened from AeonLab, which shares the system uid. -->
         <activity
             android:name=".signal.SignalIconsActivity"
             android:label="@string/themestore_signal_title"

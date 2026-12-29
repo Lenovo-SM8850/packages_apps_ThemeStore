@@ -35,7 +35,7 @@ private val STYLE = OverlayStyle(
     onApplied = ::resetPlugAnimation,
 )
 
-// SystemUI plays a drawn plug-in animation picked in SynkLab before it looks at the overlays.
+// SystemUI plays a drawn plug-in animation picked in AeonLab before it looks at the overlays.
 private fun resetPlugAnimation(context: Context) {
     Settings.System.putIntForUser(context.contentResolver, "charging_plug_animation", 0,
         UserHandle.USER_CURRENT)
